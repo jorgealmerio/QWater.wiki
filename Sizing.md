@@ -1,0 +1,1 @@
+![Pipes settings](https://github.com/jorgealmerio/QWater/wiki/images/QWater_pipes.png)
